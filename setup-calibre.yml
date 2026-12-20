@@ -19,3 +19,4 @@
         calibre_web_library_dir: "{{ calibre.web_library_dir }}"
         calibre_upload_dir: "{{ calibre.upload_dir }}"
         calibre_password: "{{ v_calibre_password }}"
+        calibre_dri_node: "{{ calibre.dri_node }}"

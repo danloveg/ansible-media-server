@@ -233,7 +233,7 @@ Since Calibre is a GUI application, there are quirks with accessing it via a web
 
 ![Paste to clipboard via the Selkies dashboard](img/selkies-dashboard-clipboard.png)
 
-- If you experience performance issues (i.e., low frame rate) in your browser, you can try one of two things. You can choose a hardware render node that support VAAPI with the `calibre_vaapi_render_node`, or you can set the **Encoder** to **jpeg** in the Selkies **Video settings**. I've not been able to get the hardware encoding working, but the **jpeg** renderer is a lot quicker on my hardware (with worse image quality).
+- If you experience performance issues (i.e., low frame rate) in your browser, you can try one of two things. You can choose a GPU render node with the `calibre_dri_node` setting, or you can set the **Encoder** to **jpeg** in the Selkies **Video settings**.
 
 ![Choose encoder via the Selkies dashboard](img/selkies-dashboard-video-settings.png)
 

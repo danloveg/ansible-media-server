@@ -4,21 +4,21 @@
 Description="eBook library (GUI desktop application)"
 
 [Container]
-Image=lscr.io/linuxserver/calibre:8.16.2
+Image=lscr.io/linuxserver/calibre:9.21.0
 ContainerName=calibre-gui
 Pod=calibre.pod
 
-{% if calibre_vaapi_render_node is defined %}
+{% if calibre_dri_node is defined %}
 # Devices
-AddDevice={{ calibre_vaapi_render_node }}
+AddDevice={{ calibre_dri_node }}
 {% endif %}
 
 # Environment variables
 Environment=PUID={{ calibre_user_id }}
 Environment=PGID={{ calibre_group_id }}
 Environment=TZ={{ calibre_timezone }}
-{% if calibre_vaapi_render_node is defined %}
-Environment=DRI_NODE={{ calibre_vaapi_render_node }}
+{% if calibre_dri_node is defined %}
+Environment=AUTO_GPU=true
 {% endif %}
 
 # Secrets

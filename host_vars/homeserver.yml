@@ -42,6 +42,7 @@ calibre:
   web_library_dir: /opt/calibre/config/MyLibrary/
   upload_dir: /data/media/upload/books/
   web_reverse_proxy: false
+  dri_node: /dev/dri
 
 copyparty:
   port: 3923
