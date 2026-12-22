@@ -3,10 +3,12 @@ name = "ansible-media-server"
 version = "0.1.0"
 description = "Ansible playbooks for media server setup"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.13"
 dependencies = [
-    "ansible==12.*",
+    "ansible==15.*",
+    "ansible-core==2.22.*",
     "ansible-core>=2.19.*",
+    "ansible-dev-tools==26.11.*",
     "ansible-dev-tools>=25.8.*",
 ]
 
